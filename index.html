@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Industria 4.0 y Automatización</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f8fb;
+      color: #333;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    header {
+      background: linear-gradient(135deg, #005f99, #00b4d8);
+      color: white;
+      padding: 20px 10px;
+      text-align: center;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    nav {
+      margin-top: 15px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffd60a;
+    }
+
+    section {
+      padding: 20px;
+      animation: slideIn 1.5s ease-in-out;
+    }
+
+    h2 {
+      color: #005f99;
+      border-bottom: 2px solid #00b4d8;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    .imagen {
+      text-align: center;
+      margin: 20px 0;
+    }
+
+    .imagen img {
+      width: 70%;
+      max-width: 500px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+      transition: transform 0.4s ease-in-out;
+    }
+
+    .imagen img:hover {
+      transform: scale(1.05);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      animation: fadeInUp 2s ease;
+    }
+
+    table, th, td {
+      border: 1px solid #00b4d8;
+    }
+
+    th, td {
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background-color: #005f99;
+      color: white;
+    }
+
+    ul {
+      list-style: square;
+      margin-left: 20px;
+    }
+
+    footer {
+      background: #005f99;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    footer a {
+      color: #ffd60a;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    footer a:hover {
+      text-decoration: underline;
+    }
+
+    /* Animaciones */
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes slideIn {
+      from { transform: translateX(-100%); opacity: 0; }
+      to { transform: translateX(0); opacity: 1; }
+    }
+
+    @keyframes fadeInUp {
+      from { transform: translateY(20px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Industria 4.0 y Automatización de Procesos</h1>
+    <nav>
+      <a href="#introduccion">Introducción</a>
+      <a href="#tecnologias">Tecnologías</a>
+      <a href="#ventajas">Ventajas</a>
+      <a href="#tabla">Ejemplo</a>
+    </nav>
+  </header>
+
+  <section id="introduccion">
+    <h2>Introducción</h2>
+    <p>
+      La Industria 4.0 representa la cuarta revolución industrial, caracterizada por la
+      digitalización, el uso de inteligencia artificial, internet de las cosas (IoT) y la
+      automatización de procesos. Esta transformación busca mejorar la eficiencia, la
+      productividad y la flexibilidad en la producción.
+    </p>
+    <div class="imagen">
+      <img src="https://atriainnovation.com/uploads/2023/11/portada-industria-4.jpg" alt="Industria 4.0">
+    </div>
+  </section>
+
+  <section id="tecnologias">
+    <h2>Tecnologías Clave</h2>
+    <ul>
+      <li>Internet de las Cosas (IoT)</li>
+      <li>Big Data y análisis avanzado</li>
+      <li>Inteligencia Artificial</li>
+      <li>Robótica colaborativa</li>
+      <li>Impresión 3D</li>
+      <li>Realidad aumentada y virtual</li>
+    </ul>
+    <div class="imagen">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQRG-9ll20eztFI3aR6n13q04iIua5xtzH_2g&s" alt="Automatización de procesos">
+    </div>
+  </section>
+
+  <section id="ventajas">
+    <h2>Ventajas de la Industria 4.0</h2>
+    <p>
+      La automatización de procesos ofrece numerosos beneficios tanto para las empresas
+      como para los consumidores:
+    </p>
+    <ul>
+      <li>Mayor eficiencia y reducción de costos</li>
+      <li>Mejora en la calidad de los productos</li>
+      <li>Flexibilidad en la producción</li>
+      <li>Toma de decisiones en tiempo real</li>
+      <li>Mayor seguridad en entornos laborales</li>
+    </ul>
+  </section>
+
+  <section id="tabla">
+    <h2>Ejemplo de Tecnologías y Aplicaciones</h2>
+    <table>
+      <tr>
+        <th>Tecnología</th>
+        <th>Aplicación</th>
+      </tr>
+      <tr>
+        <td>IoT</td>
+        <td>Monitoreo en tiempo real de máquinas</td>
+      </tr>
+      <tr>
+        <td>IA</td>
+        <td>Mantenimiento predictivo</td>
+      </tr>
+      <tr>
+        <td>Robótica</td>
+        <td>Producción automatizada en fábricas</td>
+      </tr>
+      <tr>
+        <td>Realidad Aumentada</td>
+        <td>Capacitación de empleados</td>
+      </tr>
+    </table>
+  </section>
+
+  <footer>
+    <p>
+      Página creada para fines educativos sobre Industria 4.0 |
+      <a href="https://es.wikipedia.org/wiki/Industria_4.0" target="_blank">Más información</a>
+    </p>
+  </footer>
+</body>
+</html>
